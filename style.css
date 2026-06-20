@@ -1,0 +1,1230 @@
+
+body{
+margin:0;
+font-family:'Arial';
+background: linear-gradient(135deg,#ffdde1,#ee9ca7,#fad0c4);
+overflow:hidden;
+}
+
+.page{
+display:none;
+height:100vh;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.page.active{
+display:flex;
+}
+
+.card{
+background: rgba(255,255,255,0.9);
+padding:25px;
+border-radius:20px;
+width:320px;
+box-shadow:0 15px 40px rgba(0,0,0,0.2);
+animation:fadeIn 0.6s ease;
+}
+
+button{
+padding:10px 18px;
+border:none;
+border-radius:12px;
+background:linear-gradient(90deg,#ff4d6d,#ff8fa3);
+color:white;
+cursor:pointer;
+margin-top:10px;
+transition:0.2s;
+}
+
+button:hover{
+transform:scale(1.05);
+}
+
+button:disabled{
+opacity:0.5;
+cursor:not-allowed;
+}
+
+.bar{
+width:100%;
+height:10px;
+background:#eee;
+border-radius:20px;
+overflow:hidden;
+margin:12px 0;
+}
+
+#fill{
+height:100%;
+width:0%;
+background:linear-gradient(90deg,#ff4d6d,#ff8fa3);
+transition:0.2s;
+}
+
+/* animasi masuk */
+@keyframes fadeIn{
+from{opacity:0;transform:translateY(20px);}
+to{opacity:1;transform:translateY(0);}
+}
+
+.sakura-container{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+pointer-events:none;
+overflow:hidden;
+z-index:1;
+}
+
+.sakura{
+position:absolute;
+top:-10%;
+font-size:18px;
+animation:fall linear infinite;
+opacity:0.8;
+}
+
+.sakura:nth-child(1){left:5%;animation-duration:6s;}
+.sakura:nth-child(2){left:15%;animation-duration:8s;}
+.sakura:nth-child(3){left:25%;animation-duration:7s;}
+.sakura:nth-child(4){left:35%;animation-duration:9s;}
+.sakura:nth-child(5){left:45%;animation-duration:6.5s;}
+.sakura:nth-child(6){left:60%;animation-duration:8.5s;}
+.sakura:nth-child(7){left:75%;animation-duration:7.5s;}
+.sakura:nth-child(8){left:90%;animation-duration:9s;}
+
+@keyframes fall{
+0%{transform:translateY(-10vh) rotate(0deg);opacity:0;}
+10%{opacity:1;}
+100%{transform:translateY(110vh) rotate(360deg);opacity:0;}
+}
+.paper{
+width:300px;
+height:420px;
+
+margin:20px auto;
+
+background-image:url("assets/images/surat.png.jpg");
+background-size:contain;
+background-repeat:no-repeat;
+background-position:center;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+position:relative;
+}
+
+.quote{
+width:75%;
+font-size:15px;
+line-height:1.8;
+color:#4a4a4a;
+text-align:center;
+white-space:pre-line;
+}
+.letterCard{
+
+width:80%;
+max-width:700px;
+
+height:75vh;
+
+overflow-y:auto;
+
+text-align:left;
+
+padding:40px;
+
+line-height:1.8;
+
+font-size:17px;
+
+background:#fffdf7;
+
+border-radius:15px;
+
+box-shadow:0 0 30px rgba(0,0,0,.15);
+
+}
+
+#typingText{
+
+white-space:pre-wrap;
+
+color:#444;
+
+}
+
+#finishBtn{
+
+display:block;
+
+margin:30px auto 0;
+
+}
+.video-container{
+    width:100%;
+    max-width:700px;
+    aspect-ratio:16/9;
+    margin:20px auto;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 10px 30px rgba(0,0,0,.2);
+}
+
+.video-container iframe{
+    width:100%;
+    height:100%;
+    border:none;
+}
+
+/* ================= SCRAPBOOK ================= */
+
+.scrapbook{
+
+background:#fffafc;
+
+border:3px dashed #ffc2d4;
+
+transform:rotate(-1deg);
+
+}
+
+/* ================= STORY ================= */
+
+.story{
+
+margin-top:20px;
+
+text-align:left;
+
+line-height:2;
+
+font-size:16px;
+
+color:#555;
+
+padding:15px;
+
+background:#fff;
+
+border-radius:15px;
+
+}
+
+/* ================= MENU BUTTON ================= */
+
+#menuPage button{
+
+display:block;
+
+width:100%;
+
+margin:15px 0;
+
+font-size:17px;
+
+padding:15px;
+
+}
+
+/* ================= LETTER ================= */
+
+.letterCard{
+
+scroll-behavior:smooth;
+
+}
+
+.letterCard::-webkit-scrollbar{
+
+width:8px;
+
+}
+
+.letterCard::-webkit-scrollbar-thumb{
+
+background:#ff9dbd;
+
+border-radius:20px;
+
+}
+
+/* ================= TYPING ================= */
+
+#typingText{
+
+font-size:18px;
+
+line-height:2;
+
+white-space:pre-wrap;
+
+color:#444;
+
+}
+
+/* ================= SONG ================= */
+
+.song-text{
+
+margin-top:20px;
+
+font-style:italic;
+
+color:#777;
+
+}
+
+/* ================= ENDING ================= */
+
+.endingCard{
+
+animation:fadeIn 1.5s;
+
+}
+
+#fadeName{
+
+margin-top:30px;
+
+font-size:28px;
+
+color:#ff5c93;
+
+animation:pulse 2s infinite;
+
+}
+
+/* ================= HEART ================= */
+
+#heartContainer{
+
+position:fixed;
+
+left:0;
+
+top:0;
+
+width:100%;
+
+height:100%;
+
+pointer-events:none;
+
+overflow:hidden;
+
+z-index:999;
+
+}
+
+.heart{
+
+position:absolute;
+
+bottom:-30px;
+
+font-size:20px;
+
+animation:fly 6s linear forwards;
+
+}
+
+@keyframes fly{
+
+0%{
+
+transform:translateY(0) scale(.5);
+
+opacity:0;
+
+}
+
+20%{
+
+opacity:1;
+
+}
+
+100%{
+
+transform:translateY(-110vh) scale(1.5);
+
+opacity:0;
+
+}
+
+}
+
+@keyframes pulse{
+
+0%{
+
+transform:scale(1);
+
+}
+
+50%{
+
+transform:scale(1.08);
+
+}
+
+100%{
+
+transform:scale(1);
+
+}
+
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:768px){
+
+.card{
+
+width:92%;
+
+padding:25px;
+
+}
+
+.letterCard{
+
+width:92%;
+
+height:80vh;
+
+font-size:15px;
+
+}
+
+#typingText{
+
+font-size:15px;
+
+}
+
+.video-container{
+
+max-width:100%;
+
+}
+
+}
+
+/* ================= GLASS EFFECT ================= */
+
+.card{
+    backdrop-filter: blur(10px);
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 20px 45px rgba(255,105,180,.3);
+}
+
+/* ================= BUTTON ================= */
+
+button{
+    padding:12px 24px;
+    border:none;
+    border-radius:12px;
+    background:linear-gradient(90deg,#ff4d6d,#ff8fa3);
+    color:white;
+    cursor:pointer;
+    margin-top:10px;
+    transition:.3s;
+    font-size:15px;
+    font-weight:bold;
+    width:auto;
+    min-width:180px;
+}
+
+button:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 15px rgba(255,105,180,.4);
+}
+
+
+
+button:active{
+    transform:scale(.96);
+}
+
+/* ================= JUDUL ================= */
+
+h1,h2{
+    color:#ff4d88;
+    animation:fadeTitle 2s infinite alternate;
+}
+
+@keyframes fadeTitle{
+
+from{
+opacity:.8;
+}
+
+to{
+opacity:1;
+text-shadow:0 0 15px pink;
+}
+
+}
+
+/* ================= STORY ================= */
+
+.story{
+
+text-align:left;
+
+line-height:1.9;
+
+font-size:16px;
+
+padding:15px;
+
+background:#fffafc;
+
+border-radius:15px;
+
+box-shadow:0 5px 15px rgba(0,0,0,.08);
+
+max-height:320px;
+
+overflow-y:auto;
+
+}
+
+/* ================= MENU ================= */
+
+#menuPage button{
+
+margin-top:12px;
+
+}
+
+/* ================= LETTER ================= */
+
+.letterCard{
+
+animation:openLetter .8s ease;
+
+}
+
+@keyframes openLetter{
+
+from{
+
+opacity:0;
+
+transform:scale(.9) rotateX(20deg);
+
+}
+
+to{
+
+opacity:1;
+
+transform:scale(1);
+
+}
+
+}
+
+#typingText{
+
+animation:fadeIn 1s;
+
+font-size:17px;
+
+line-height:2;
+
+}
+
+/* ================= SCROLL ================= */
+
+::-webkit-scrollbar{
+
+width:8px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+background:pink;
+
+border-radius:20px;
+
+}
+
+/* ================= HEART ================= */
+
+#heartContainer{
+
+position:fixed;
+
+left:0;
+
+top:0;
+
+width:100%;
+
+height:100%;
+
+pointer-events:none;
+
+overflow:hidden;
+
+z-index:999;
+
+}
+
+.heart{
+
+position:absolute;
+
+bottom:-50px;
+
+animation:fly 6s linear forwards;
+
+}
+
+@keyframes fly{
+
+0%{
+
+transform:translateY(0) scale(.5);
+
+opacity:0;
+
+}
+
+20%{
+
+opacity:1;
+
+}
+
+100%{
+
+transform:translateY(-110vh) rotate(360deg) scale(1.5);
+
+opacity:0;
+
+}
+
+}
+
+/* ================= PAGE ================= */
+
+.page{
+
+animation:pageFade .6s;
+
+}
+
+@keyframes pageFade{
+
+from{
+
+opacity:0;
+
+transform:translateY(20px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+/* ================= VIDEO ================= */
+
+.video-container{
+
+transition:.4s;
+
+}
+
+.video-container:hover{
+
+transform:scale(1.02);
+
+box-shadow:0 15px 40px rgba(255,105,180,.4);
+
+}
+
+/* ================= ENDING ================= */
+
+#fadeName{
+
+animation:blink 2s infinite;
+
+}
+
+@keyframes blink{
+
+50%{
+
+opacity:.3;
+
+}
+
+}
+
+/* ================= BACKGROUND ================= */
+
+body{
+
+background-size:400% 400%;
+
+animation:bgMove 12s ease infinite;
+
+}
+
+@keyframes bgMove{
+
+0%{
+
+background-position:0% 50%;
+
+}
+
+50%{
+
+background-position:100% 50%;
+
+}
+
+100%{
+
+background-position:0% 50%;
+
+}
+
+}
+
+
+/* ================= GLASS EFFECT ================= */
+
+.card{
+
+backdrop-filter:blur(15px);
+
+background:rgba(255,255,255,.75);
+
+border:1px solid rgba(255,255,255,.6);
+
+box-shadow:
+0 15px 35px rgba(255,105,180,.15),
+0 0 20px rgba(255,255,255,.3);
+
+}
+
+/* ================= CARD ANIMATION ================= */
+
+.card{
+
+animation:cardShow .8s ease;
+
+}
+
+@keyframes cardShow{
+
+0%{
+
+opacity:0;
+
+transform:translateY(40px) scale(.9);
+
+}
+
+100%{
+
+opacity:1;
+
+transform:translateY(0) scale(1);
+
+}
+
+}
+
+/* ================= TITLE ================= */
+
+h1{
+
+font-size:32px;
+
+letter-spacing:2px;
+
+color:#ff5d8f;
+
+text-shadow:
+
+0 0 10px pink,
+
+0 0 20px rgba(255,100,150,.4);
+
+animation:titleGlow 2s infinite alternate;
+
+}
+
+@keyframes titleGlow{
+
+from{
+
+text-shadow:0 0 8px pink;
+
+}
+
+to{
+
+text-shadow:
+
+0 0 18px hotpink,
+
+0 0 35px pink;
+
+}
+
+}
+
+/* ================= PARAGRAPH ================= */
+
+p{
+
+line-height:1.8;
+
+color:#555;
+
+}
+
+/* ================= BUTTON ================= */
+
+button{
+
+position:relative;
+
+overflow:hidden;
+
+font-weight:bold;
+
+letter-spacing:1px;
+
+}
+
+button::before{
+
+content:"";
+
+position:absolute;
+
+top:0;
+
+left:-100%;
+
+width:100%;
+
+height:100%;
+
+background:rgba(255,255,255,.35);
+
+transform:skewX(-30deg);
+
+transition:.5s;
+
+}
+
+button:hover::before{
+
+left:120%;
+
+}
+
+button:hover{
+
+transform:translateY(-4px);
+
+box-shadow:0 10px 25px rgba(255,80,130,.3);
+
+}
+
+/* ================= MENU ================= */
+
+#btnKenal,
+#btnSuka,
+#btnMoment,
+#btnSong,
+#btnLetter{
+
+margin:10px auto;
+
+display:block;
+
+width:220px;
+
+}
+
+/* ================= STORY ================= */
+
+.story{
+
+padding:18px;
+
+border-radius:15px;
+
+background:rgba(255,255,255,.8);
+
+box-shadow:0 5px 15px rgba(0,0,0,.08);
+
+line-height:1.9;
+
+text-align:left;
+
+}
+
+/* ================= LETTER ================= */
+
+.letterCard{
+
+background:
+
+linear-gradient(
+
+180deg,
+
+#fffdfb,
+
+#fff8f4
+
+);
+
+border:2px dashed #ffb3cb;
+
+position:relative;
+
+}
+
+.letterCard::after{
+
+content:"🌸";
+
+position:absolute;
+
+top:15px;
+
+right:18px;
+
+font-size:24px;
+
+opacity:.4;
+
+}
+
+/* ================= TYPING ================= */
+
+#typingText{
+
+font-size:17px;
+
+line-height:2;
+
+color:#444;
+
+animation:fadeTyping .5s;
+
+}
+
+@keyframes fadeTyping{
+
+from{
+
+opacity:0;
+
+}
+
+to{
+
+opacity:1;
+
+}
+
+}
+
+/* ================= SCROLL ================= */
+
+::-webkit-scrollbar{
+
+width:8px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+background:#ff9fc1;
+
+border-radius:20px;
+
+}
+
+::-webkit-scrollbar-track{
+
+background:#ffe9f2;
+
+}
+
+/* ================= VIDEO ================= */
+
+.video-container{
+
+transition:.4s;
+
+border-radius:20px;
+
+overflow:hidden;
+
+}
+
+.video-container:hover{
+
+transform:scale(1.03);
+
+box-shadow:
+
+0 15px 35px rgba(0,0,0,.25);
+
+}
+
+/* ================= LOADING ================= */
+
+.bar{
+
+height:14px;
+
+background:#ffd6e3;
+
+}
+
+#fill{
+
+background:
+
+linear-gradient(
+
+90deg,
+
+#ff5c91,
+
+#ff9ab8,
+
+#ffd3df
+
+);
+
+box-shadow:
+
+0 0 15px pink;
+
+}
+
+/* ================= HEART ================= */
+
+.heart{
+
+position:fixed;
+
+bottom:-30px;
+
+pointer-events:none;
+
+animation:flyHeart 6s linear forwards;
+
+}
+
+@keyframes flyHeart{
+
+0%{
+
+opacity:0;
+
+transform:translateY(0) scale(.5);
+
+}
+
+15%{
+
+opacity:1;
+
+}
+
+100%{
+
+opacity:0;
+
+transform:
+
+translateY(-110vh)
+
+translateX(60px)
+
+rotate(360deg)
+
+scale(1.6);
+
+}
+
+}
+
+/* ================= PAGE ================= */
+
+.page{
+
+animation:pageFade .8s;
+
+}
+
+@keyframes pageFade{
+
+from{
+
+opacity:0;
+
+transform:scale(.97);
+
+}
+
+to{
+
+opacity:1;
+
+transform:scale(1);
+
+}
+
+}
+
+/* ================= ENDING ================= */
+
+.endingCard{
+
+animation:endGlow 3s infinite alternate;
+
+}
+
+@keyframes endGlow{
+
+from{
+
+box-shadow:
+
+0 0 15px rgba(255,180,200,.3);
+
+}
+
+to{
+
+box-shadow:
+
+0 0 40px rgba(255,120,170,.5);
+
+}
+
+}
+
+/* ================= SAKURA ================= */
+
+.sakura{
+
+filter:drop-shadow(0 0 6px pink);
+
+animation-timing-function:linear;
+
+}
+
+/* ================= BACKGROUND LIGHT ================= */
+
+body::before{
+
+content:"";
+
+position:fixed;
+
+width:500px;
+
+height:500px;
+
+border-radius:50%;
+
+background:rgba(255,255,255,.25);
+
+filter:blur(100px);
+
+top:-150px;
+
+left:-100px;
+
+animation:lightMove 10s infinite alternate;
+
+pointer-events:none;
+
+}
+
+@keyframes lightMove{
+
+from{
+
+transform:translateX(0);
+
+}
+
+to{
+
+transform:translateX(300px);
+
+}
+
+}
+.card{
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+button{
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+.page.active{
+    animation:fadeIn .7s;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
